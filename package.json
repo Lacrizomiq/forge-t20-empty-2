@@ -1,0 +1,10 @@
+{
+  "name": "roman-numerals",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Roman numeral conversion for integers 1 to 3999",
+  "main": "roman.js",
+  "scripts": {
+    "test": "node --test"
+  }
+}
