@@ -41,6 +41,7 @@ function askNext() {
   }
 
   const question = questions[current];
+  console.log(`${current + 1}/${questions.length}`);
   console.log(question.text);
   question.answers.forEach((answer, index) => {
     console.log(`  ${index + 1}. ${answer}`);
