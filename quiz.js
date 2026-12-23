@@ -31,8 +31,9 @@ function isCorrect(question, input) {
 
 function askNext() {
   if (current >= questions.length) {
-    console.log(`Score: ${points}/${questions.length}`);
-    if (points === questions.length) {
+    const score = points;
+    console.log(`Score: ${score}/${questions.length}`);
+    if (score === questions.length) {
       console.log("Bravo!");
     }
     rl.close();

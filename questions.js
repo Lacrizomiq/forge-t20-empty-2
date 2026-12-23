@@ -10,8 +10,8 @@ const questions = [
     good: 1,
   },
   {
-    text: "What is the capital of Canada?",
-    answers: ["Toronto", "Vancouver", "Ottawa"],
+    text: "What is the capital of Australia?",
+    answers: ["Sydney", "Melbourne", "Canberra"],
     good: 2,
   },
   {
@@ -20,9 +20,9 @@ const questions = [
     good: 1,
   },
   {
-    text: "What is the capital of Australia?",
-    answers: ["Sydney", "Melbourne", "Canberra"],
-    good: 2,
+    text: "What is the capital of Germany?",
+    answers: ["Berlin", "Munich", "Hamburg"],
+    good: 0,
   },
 ];
 
