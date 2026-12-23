@@ -67,4 +67,5 @@ function askNext() {
   });
 }
 
+console.log("Welcome to the capitals quiz!");
 askNext();
