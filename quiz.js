@@ -6,7 +6,7 @@ const rl = readline.createInterface({
   output: process.stdout,
 });
 
-let score = 0;
+let points = 0;
 let current = 0;
 
 function isCorrect(question, input) {
@@ -31,7 +31,7 @@ function isCorrect(question, input) {
 
 function askNext() {
   if (current >= questions.length) {
-    console.log(`Score: ${score}/${questions.length}`);
+    console.log(`Score: ${points}/${questions.length}`);
     rl.close();
     return;
   }
@@ -44,7 +44,7 @@ function askNext() {
 
   rl.question("Your answer: ", (input) => {
     if (isCorrect(question, input)) {
-      score += 1;
+      points += 1;
     }
     current += 1;
     askNext();
