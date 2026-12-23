@@ -34,6 +34,11 @@ const questions = [
     answers: ["Brasília", "Rio de Janeiro", "São Paulo"],
     good: 0,
   },
+  {
+    text: "What is the capital of Canada?",
+    answers: ["Toronto", "Vancouver", "Ottawa"],
+    good: 2,
+  },
 ];
 
 module.exports = questions;
