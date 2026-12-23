@@ -1,0 +1,8 @@
+{
+  "name": "forge-t20-empty-2",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --check questions.js && node --check quiz.js"
+  }
+}
