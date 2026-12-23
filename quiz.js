@@ -47,6 +47,7 @@ function askNext() {
     if (score === shuffled.length) {
       console.log("Bravo!");
     }
+    console.log("Goodbye!");
     rl.close();
     return;
   }
