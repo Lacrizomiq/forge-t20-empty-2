@@ -67,5 +67,5 @@ function askNext() {
   });
 }
 
-console.log("Welcome to the capitals quiz!");
+console.log(`Welcome to the capitals quiz! There are ${shuffled.length} questions.`);
 askNext();
