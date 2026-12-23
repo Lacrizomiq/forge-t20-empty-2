@@ -2,7 +2,7 @@
 
 ## Capital quiz
 
-A small terminal quiz with five questions about capitals. It uses only Node.js, so there is nothing to install.
+A small terminal quiz with seven questions about capitals, asked in random order each run. It uses only Node.js, so there is nothing to install.
 
 Run it from the project directory:
 

@@ -24,6 +24,16 @@ const questions = [
     answers: ["Berlin", "Munich", "Hamburg"],
     good: 0,
   },
+  {
+    text: "What is the capital of Spain?",
+    answers: ["Barcelona", "Seville", "Madrid"],
+    good: 2,
+  },
+  {
+    text: "What is the capital of Brazil?",
+    answers: ["Brasília", "Rio de Janeiro", "São Paulo"],
+    good: 0,
+  },
 ];
 
 module.exports = questions;

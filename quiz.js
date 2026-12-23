@@ -6,6 +6,17 @@ const rl = readline.createInterface({
   output: process.stdout,
 });
 
+function shuffle(items) {
+  const result = [...items];
+  for (let i = result.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+  return result;
+}
+
+const shuffled = shuffle(questions);
+
 let points = 0;
 let current = 0;
 
@@ -30,18 +41,18 @@ function isCorrect(question, input) {
 }
 
 function askNext() {
-  if (current >= questions.length) {
+  if (current >= shuffled.length) {
     const score = points;
-    console.log(`Score: ${score}/${questions.length}`);
-    if (score === questions.length) {
+    console.log(`Score: ${score}/${shuffled.length}`);
+    if (score === shuffled.length) {
       console.log("Bravo!");
     }
     rl.close();
     return;
   }
 
-  const question = questions[current];
-  console.log(`${current + 1}/${questions.length}`);
+  const question = shuffled[current];
+  console.log(`${current + 1}/${shuffled.length}`);
   console.log(question.text);
   question.answers.forEach((answer, index) => {
     console.log(`  ${index + 1}. ${answer}`);
